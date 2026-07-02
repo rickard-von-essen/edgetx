@@ -19,6 +19,8 @@
  * GNU General Public License for more details.
  */
 
+// Trigger build
+
 #include <QApplication>
 #include <QDateTime>
 #include <QDir>
